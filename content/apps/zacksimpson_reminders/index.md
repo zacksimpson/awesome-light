@@ -6,7 +6,9 @@ download: "https://github.com/zacksimpson/reminders-tool/releases"
 author: "zacksimpson"
 author_url: "https://github.com/zacksimpson"
 category: "Productivity"
+light_sdk: true
 editor_pick: true
+light_approved: true
 images:
   - A.jpg
   - B.jpg
@@ -14,4 +16,3 @@ images:
   - D.jpg
 description: "A simple productivity task management tool designed for the Light Phone III."
 ---
-
