@@ -14,5 +14,5 @@ images:
 description: "A simple daily Bible verse tool for the Light Phone III."
 light_sdk: true
 editor_pick: true
+light_approved: true
 ---
-
